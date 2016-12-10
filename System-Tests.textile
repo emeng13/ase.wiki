@@ -31,4 +31,37 @@ Test accessing the bills:
 Test inviting friends to the bill:
 1. User invites a friend to their bill successfully. System adds the friend to the Friends table on the page.
      Input: Friend's Email: "annawen12@gmail.com"
-2. 
+2. User invites a friend using a nonexistent email to the bill. System displays "NO ACCOUNT WITH THIS EMAIL EXISTS" error page. 
+3. User invites a friend using a poorly formatted email to the bill. System displays "PLEASE INPUT EMAIL IN CORRECT FORMAT" error page.
+4. User submits a blank email while inviting a friend to the bill. System displays "PLEASE ENTER EMAIL" error page.
+
+Test adding items to the bill:
+1. User successfully adds items to the bill. User sees the items being added to the bill.
+2. User adds invalid item name, price or quantity to the bill. System displays "INVALID INPUT VALUES (Price and Quantity have to be positive values, Item Name can only include alphanumeric characters)" error page.
+3. User leaves some input fields blank while adding an item to the bill. System displays "PLEASE FILL IN ALL VALUES" error page.
+
+Bugs found: System doesn't accept items with spaces (ex: "French Fries", "Chicken Wings"). This issue has been added to Github issues.
+
+Test editing and deleting items in the bill:
+1. User successfully edits each of their items' prices and quantities by clicking "edit" beside their items. System redirects the user to a page to input new values for items and updates items' values in the bill. 
+2. User successfully deletes desired items of their own. The user no longer sees the item in the bill.
+
+Test splitting bill cost:
+1. User successfully splits cost in the bill by entering values in "Post Tax Total", "Tip" and submitting the form. System redirects the user to a page that states amount owed. On bill home page, the user sees his/her amount owed beside the bill ID.
+2. User leaves some input fields blank while splitting cost. System displays "PLEASE FILL IN ALL VALUES" error page. 
+3. User inputs invalid entries in "Post Tax total", "Tip" or both. System displays "NUMERICAL INPUTS ONLY" error page.
+4. User inputs nonpositive values in "Post Tax total", "Tip" or both. System displays "TIP AND POST TAX COST HAVE TO BE POSITIVE VALUES" error page.
+5. User inputs incorrect post tax total (less than the total cost in the bill). System displays "USER BILL GREATER THAN TOTAL BILL" error page.
+
+Test editing settings:
+1. User access his/her settings by clicking "Settings." System redirects the user to Settings page. User clicks "Edit" and the system redirects to input fields to edit the user's information. User leaves blank in fields they don't want to edit. User successfully edits first name, last name. System shows the updated information in "Settings."
+3. User inputs a poorly formatted email in the email field. System asks the user to input a valid email.
+4. User inputs an non-unique, existing email in the email field. System responds "Email already exists in application!"
+5. User successfully edits his/her email. System logs the user out asking the user to log back in using the new email address.
+6. User successfully edits the password. System redirects the user to the home login page with the notification of "Password was successfully reset."
+
+Test logging out of the account:
+1. User successfully logs out of his/her account by clicking "Logout." System redirects the user to the home login page.
+
+
+
