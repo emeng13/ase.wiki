@@ -32,33 +32,50 @@ Test inviting friends to the bill:
 1. User invites a friend to their bill successfully. System adds the friend to the Friends table on the page.
      Input: Friend's Email: "annawen12@gmail.com"
 2. User invites a friend using a nonexistent email to the bill. System displays "NO ACCOUNT WITH THIS EMAIL EXISTS" error page. 
+     Input: Friend's Email: "hello@test123535"
 3. User invites a friend using a poorly formatted email to the bill. System displays "PLEASE INPUT EMAIL IN CORRECT FORMAT" error page.
+     Input: Friend's Email: "hellotest123535"
 4. User submits a blank email while inviting a friend to the bill. System displays "PLEASE ENTER EMAIL" error page.
+     Input: Friend's Email: " "
 
-Test adding items to the bill:
+Test adding items to the bill:**
 1. User successfully adds items to the bill. User sees the items being added to the bill.
+     Input: Item:"Chicken" Price:"5.00" Quantity:"1"
 2. User adds invalid item name, price or quantity to the bill. System displays "INVALID INPUT VALUES (Price and Quantity have to be positive values, Item Name can only include alphanumeric characters)" error page.
+     Input: Item:"Chicken" Price:"wewe" Quantity:"1"
 3. User leaves some input fields blank while adding an item to the bill. System displays "PLEASE FILL IN ALL VALUES" error page.
+     Input: Item:"" Price:"wewe" Quantity:""
 
 Bugs found: System doesn't accept items with spaces (ex: "French Fries", "Chicken Wings"). This issue has been added to Github issues.
 
 Test editing and deleting items in the bill:
 1. User successfully edits each of their items' prices and quantities by clicking "edit" beside their items. System redirects the user to a page to input new values for items and updates items' values in the bill. 
+     Input:Price:"6.00" Quantity:"2"
 2. User successfully deletes desired items of their own. The user no longer sees the item in the bill.
+     User clicks "delete" button for item they wish to delete
 
 Test splitting bill cost:
 1. User successfully splits cost in the bill by entering values in "Post Tax Total", "Tip" and submitting the form. System redirects the user to a page that states amount owed. On bill home page, the user sees his/her amount owed beside the bill ID.
+     Input: Post Tax Total:"15.00" Tip:".15"
 2. User leaves some input fields blank while splitting cost. System displays "PLEASE FILL IN ALL VALUES" error page. 
+     Input: Post Tax Total:"" Tip:".15"
 3. User inputs invalid entries in "Post Tax total", "Tip" or both. System displays "NUMERICAL INPUTS ONLY" error page.
+     Input: Post Tax Total:"test" Tip:"testing"
 4. User inputs nonpositive values in "Post Tax total", "Tip" or both. System displays "TIP AND POST TAX COST HAVE TO BE POSITIVE VALUES" error page.
+     Input: Post Tax Total:"-12.00" Tip:".12"
 5. User inputs incorrect post tax total (less than the total cost in the bill). System displays "USER BILL GREATER THAN TOTAL BILL" error page.
 
 Test editing settings:
 1. User access his/her settings by clicking "Settings." System redirects the user to Settings page. User clicks "Edit" and the system redirects to input fields to edit the user's information. User leaves blank in fields they don't want to edit. User successfully edits first name, last name. System shows the updated information in "Settings."
 3. User inputs a poorly formatted email in the email field. System asks the user to input a valid email.
+     Input: First Name:"" Last Name:"" Email:"hello1234"
 4. User inputs an non-unique, existing email in the email field. System responds "Email already exists in application!"
+     Input: First Name:"" Last Name:"" Email:"annawen12@gmail.com"
 5. User successfully edits his/her email. System logs the user out asking the user to log back in using the new email address.
+     Input: First Name:"" Last Name:"" Email:"hello@testing123455"
 6. User successfully edits the password. System redirects the user to the home login page with the notification of "Password was successfully reset."
+     User clicks "change password" button
+     Input: Email:"hello@testing123455" New Password:"testing1234"
 
 Test logging out of the account:
 1. User successfully logs out of his/her account by clicking "Logout." System redirects the user to the home login page.
