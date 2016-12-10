@@ -93,6 +93,7 @@ You should see the changed name.
 ***
 
 Change your Email:
+
 1. Input “test@testtwo” in the “email” input section
 2. Click the “edit” button
 
