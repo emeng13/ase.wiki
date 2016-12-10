@@ -1,12 +1,18 @@
 Test creating an account:
 1. User creates an account with valid inputs. System responds "Your account is registered successfully!"
+     Inputs: First Name: "Anna" Last Name:"Wen" Email:"hello@test" Password:"testing"
 2. User creates an account with invalid email format. Then system asks the user to fill in valid email. 
+     Inputs: First Name: "Anna" Last Name:"Wen" Email:"hello3423" Password:"testing"
 3. User creates an account with an already existing email. System responds "You registered with the same email before."
+     Inputs: First Name: "Anna" Last Name:"Wen" Email:"annawen12@gmail.com" Password:"testing"
 
 Test logging into an account:
 1. User logs into an account with correct inputs. System redirects the user to the main bill page.
+     Inputs: Email:"hello@test" Password:"testing"
 2. User logs into an account using a nonexistent email. System responds "Sign up first!"
+     Inputs: Email:"hello@1234566" Password:"testing"
 3. User logs into an account using incorrect password. System responds "Incorrect password!"
+     Inputs: Email:"hello@test" Password:"testing1234"
 
 Test resetting password:
 1. User resets password successfully. System redirects the user to the home page and responds "Password was successfully reset."
