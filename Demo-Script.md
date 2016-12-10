@@ -71,6 +71,7 @@ Invite a friend to the bill by entering their email:
 One of the group members (annawen12@gmail.com) will then sign in on her account and add in their own items.
 
 Calculate their bill total:
+
 1. Input “15.00” in the post-tax total input section
 2. Input “.15” in the tx input section
 3. Click the “Submit” button
@@ -80,6 +81,7 @@ You should see the total amount that you owe. If you click to go back to your bi
 ***
 
 Change your name:
+
 1. Click the “settings” button on the side bar
 2. Click the “edit” button 
 3. Input “Tammy” in the “First Name” input section
@@ -99,6 +101,7 @@ You will be signed out. Sign back in with the new email, and click the settings 
 ***
 
 Change your password:
+
 1. Click the “change password” button
 2. Input “test@testtwo” in the email input section
 3. Click the “submit” button
@@ -110,4 +113,5 @@ You will be signed out and a notification will be displayed with your password r
 *** 
 
 Log Out:
+
 1. Click the “log out” button 
