@@ -4,4 +4,20 @@ Test creating an account:
 3. User creates an account with an already existing email. System responds "You registered with the same email before."
 
 Test logging into an account:
-1. 
+1. User logs into an account with correct inputs. System redirects the user to the main bill page.
+2. User logs into an account using a nonexistent email. System responds "Sign up first!"
+3. User logs into an account using incorrect password. System responds "Incorrect password!"
+
+Test resetting password:
+1. User resets password successfully. System redirects the user to the home page and responds "Password was successfully reset."
+2. User resets password using unregistered email. System responds "There is no account with this email address."
+
+Test creating a new bill:
+1. User creates a new bill successfully. System responds "Bill was created" with the associated bill ID.
+
+Test accessing the bills:
+1. User accesses the bill by clicking "Access". System redirects the user to the page with that specific bill details.
+
+Test inviting friends to the bill:
+1. User invites a friend to their bill successfully. System adds the friend to the Friends table on the page.
+2. 
