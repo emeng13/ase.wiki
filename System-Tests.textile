@@ -16,14 +16,19 @@ Test logging into an account:
 
 Test resetting password:
 1. User resets password successfully. System redirects the user to the home page and responds "Password was successfully reset."
+     Inputs: Email:"hello@test" New Password:"testing!"
 2. User resets password using unregistered email. System responds "There is no account with this email address."
+     Inputs: Email:"hello@test1234" 
 
 Test creating a new bill:
 1. User creates a new bill successfully. System responds "Bill was created" with the associated bill ID.
+     User clicks the "Create" button under "Create A New Bill Session"
 
 Test accessing the bills:
 1. User accesses the bill by clicking "Access". System redirects the user to the page with that specific bill details.
+     User clicks the "Access" button for corresponding new bill 
 
 Test inviting friends to the bill:
 1. User invites a friend to their bill successfully. System adds the friend to the Friends table on the page.
+     Input: Friend's Email: "annawen12@gmail.com"
 2. 
